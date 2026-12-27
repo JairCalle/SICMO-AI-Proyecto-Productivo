@@ -1,0 +1,1 @@
+Cada archivo contiene un algoritmo independiente. Abra un .psc por vez en PSeInt, revise la sintaxis según su versión y ejecute con datos de prueba. Son ejercicios académicos; no son una aplicación conectada a la base de datos.
